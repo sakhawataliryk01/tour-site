@@ -21,6 +21,7 @@
 /build
 
 # misc
+temp_auto_push.bat
 .DS_Store
 *.pem
 
@@ -31,7 +32,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # uploaded tour images (local driver)
 /public/uploads/tours/*
@@ -44,3 +44,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.gitignore
+branch_structure.json
+config.bat
